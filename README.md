@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ayaan Munshi 👋</h1>
 
 <p align="center">
-  Software Engineering student @ Western University · <strong>2+ Years</strong> of experience across engineering, trading, and forward-deployed roles
+  Software Eng student @ Western University · <strong>2+ Years</strong> of experience across engineering, trading, and forward-deployed roles
 </p>
 
 <p align="center">
